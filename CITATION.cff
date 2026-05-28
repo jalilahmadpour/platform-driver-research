@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Platform Driver Research — Tehran Ride-Hailing Study"
+message: "If you use this software or dataset, please cite both the software and the associated article."
+type: dataset
+authors:
+  - family-names: Ahmadpour
+    given-names: Jalil
+    affiliation: "Allameh Tabataba'i University, Tehran, Iran"
+repository-code: "https://github.com/USERNAME/platform-driver-research"
+url: "https://github.com/USERNAME/platform-driver-research"
+abstract: >-
+  Replication data and code for a study of algorithmic management and
+  distributional justice among ride-hailing platform drivers in Tehran.
+  Online survey (n = 444) analysed with binary and ordered logistic regression.
+  Findings on perceived justice, income uncertainty, and work dignity as
+  predictors of driver exit intention.
+keywords:
+  - algorithmic management
+  - platform work
+  - gig economy
+  - distributional justice
+  - Iran
+  - labour economics
+  - ride-hailing
+  - Tehran
+license: MIT
+version: "0.1.0"
+date-released: "2026-05-28"
+preferred-citation:
+  type: article
+  title: "Algorithmic management and distributional justice: Evidence from Tehran's platform drivers"
+  authors:
+    - family-names: Ahmadpour
+      given-names: Jalil
+  journal: "The Economic and Labour Relations Review"
+  year: 2026
+  notes: "Under review; details to be updated upon acceptance."
