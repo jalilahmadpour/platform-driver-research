@@ -6,8 +6,8 @@ authors:
   - family-names: Ahmadpour
     given-names: Jalil
     affiliation: "Allameh Tabataba'i University, Tehran, Iran"
-repository-code: "https://github.com/USERNAME/platform-driver-research"
-url: "https://github.com/USERNAME/platform-driver-research"
+repository-code: "https://github.com/jalilahmadpour/platform-driver-research"
+url: "https://github.com/jalilahmadpour/platform-driver-research"
 abstract: >-
   Replication data and code for a study of algorithmic management and
   distributional justice among ride-hailing platform drivers in Tehran.
@@ -30,8 +30,18 @@ preferred-citation:
   type: article
   title: "Algorithmic management and distributional justice: Evidence from Tehran's platform drivers"
   authors:
+    - family-names: Habibian
+      given-names: Majid
+      email: m.habibian@atu.ac.ir
+      affiliation: "Allameh Tabataba'i University, Tehran, Iran"	      
+	- family-names: Amadeh
+      given-names: Hamid
+      email: h.amadeh@atu.ac.ir
+      affiliation: "Allameh Tabataba'i University, Tehran, Iran"	  
     - family-names: Ahmadpour
       given-names: Jalil
+      email: jalil.ahmadpour@gmail.com
+      affiliation: "Allameh Tabataba'i University, Tehran, Iran"	  
   journal: "The Economic and Labour Relations Review"
   year: 2026
   notes: "Under review; details to be updated upon acceptance."

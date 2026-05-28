@@ -16,7 +16,7 @@ This repository contains the data, code, and supplementary materials supporting 
 
 ```bash
 # Clone the repository
-git clone https://github.com/USERNAME/platform-driver-research.git
+git clone https://github.com/jalilahmadpour/platform-driver-research.git
 cd platform-driver-research
 
 # Install dependencies
@@ -161,6 +161,6 @@ This research was conducted as part of a Master's thesis at Allameh Tabataba'i U
 
 ## Issues and contributions
 
-Found a bug or have a question? Please [open an issue](https://github.com/USERNAME/platform-driver-research/issues).
+Found a bug or have a question? Please [open an issue](https://github.com/jalilahmadpour/platform-driver-research/issues).
 
 For substantive academic correspondence about the research, please contact the author directly.
