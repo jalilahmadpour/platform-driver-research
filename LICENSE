@@ -21,7 +21,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
-
 Note on data licensing:
-The dataset in `data/processed/` is licensed separately under Creative Commons
-Attribution 4.0 International (CC BY 4.0). See `data/README.md` for details.
+The dataset in data/processed/ is licensed separately under Creative Commons
+Attribution 4.0 International (CC BY 4.0). See data/README.md for details.

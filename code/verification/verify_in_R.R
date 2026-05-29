@@ -51,9 +51,9 @@ print(round(ct1[1:8, ], 4))
 
 ll1 <- logLik(m1); ll1_null <- logLik(update(m1, . ~ 1))
 cat("\nMcFadden Pseudo R2:", round(1 - as.numeric(ll1/ll1_null), 4), "\n")
-cat("\n>>> PYTHON COMPARISON (M1, clean, n=422):\n")
-cat(">>>   expectation_gap=1.231(p=.044), platform=0.501(p=.001),\n")
-cat(">>>   work_type=0.930(p<.001), gender=-1.141(p=.013), R2=0.045\n\n")
+cat("\n>>> Python M1 (clean, n=444), پس از اصلاحات:\n")
+cat(">>>   expectation_gap=1.437(p=.014), platform=0.302(p=.039),\n")
+cat(">>>   gender=-1.081(p=.011), R2=0.021\n\n")
 
 # ============================================================================
 # MODEL M2: Binary Logit — Definite Exit Intent
@@ -85,9 +85,9 @@ cat("\nMcFadden Pseudo R2:", round(1 - as.numeric(ll2/ll2_null), 4), "\n")
 auc2 <- compute_auc(m2_data$exit_definite, predict(m2, type = "response"))
 cat("AUC:", round(auc2, 4), "\n")
 
-cat("\n>>> PYTHON COMPARISON (M2, clean, n=422):\n")
-cat(">>>   justice=-0.300(OR=0.74,p=.032), gharar=0.285(OR=1.33,p=.013),\n")
-cat(">>>   dignity=-0.624(OR=0.54,p<.001), R2=0.086, AUC=0.686\n\n")
+cat("\n>>> Python M2 (clean, n=444), پس از اصلاحات schema:\n")
+cat(">>>   justice=-0.230(OR=0.79,p=.057), gharar=0.268(OR=1.31,p=.037),\n")
+cat(">>>   dignity=-0.626(OR=0.53,p<.001), R2=0.090, AUC=0.695\n\n")
 
 # ============================================================================
 # MODEL M3: Ordered Logit — Job Dissatisfaction
@@ -96,13 +96,13 @@ cat("====================================================================\n")
 cat("M3: Job Dissatisfaction (Ordered Logit)\n")
 cat("====================================================================\n")
 
-m3_data <- df[, c("dissat","income_cv","transparency","dignity",
+m3_data <- df[, c("satisfaction","income_cv","transparency","dignity","support_quality",
                   "age","experience","platform_both","fulltime")]
 m3_data <- na.omit(m3_data)
-m3_data$dissat <- factor(m3_data$dissat, ordered = TRUE)
+m3_data$satisfaction <- factor(m3_data$satisfaction, ordered = TRUE)
 cat("n =", nrow(m3_data), "\n\n")
 
-m3 <- polr(dissat ~ income_cv + transparency + dignity + age +
+m3 <- polr(satisfaction ~ income_cv + transparency + dignity + support_quality + age +
                     experience + platform_both + fulltime,
            data = m3_data, Hess = TRUE, method = "logistic")
 
@@ -110,13 +110,13 @@ ct3 <- coef(summary(m3))
 p3 <- pnorm(abs(ct3[, "t value"]), lower.tail = FALSE) * 2
 ct3 <- cbind(ct3, "p value" = round(p3, 4))
 cat("Coefficients:\n")
-print(round(ct3[1:7, ], 4))
+print(round(ct3[1:8, ], 4))
 
 ll3 <- logLik(m3); ll3_null <- logLik(update(m3, . ~ 1))
 cat("\nMcFadden Pseudo R2:", round(1 - as.numeric(ll3/ll3_null), 4), "\n")
-cat("\n>>> PYTHON COMPARISON (M3, clean, n=444):\n")
-cat(">>>   income_cv=1.281(p=.009), dignity=0.992(p<.001),\n")
-cat(">>>   support/work_type sig, R2=0.139\n\n")
+cat("\n>>> Python M3 (clean, n=444): DV=satisfaction, با support_quality\n")
+cat(">>>   income_cv=0.957(p=.042), dignity=1.013(p<.001),\n")
+cat(">>>   support_quality=0.559(p<.001), work_type=0.616(p=.022), R2=0.133\n\n")
 
 cat("====================================================================\n")
 cat("VERIFICATION COMPLETE\n")

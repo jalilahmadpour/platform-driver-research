@@ -20,7 +20,7 @@
 | `age_band_code / age_band_label` | Age band | ordinal | 22.5 = Under 25; 29.5 = 25–34; 39.5 = 35–44; 49.5 = 45–54; 60.0 = 55+ |
 | `platform_code / platform_label` | Platform(s) used | categorical | snapp_only = Platform A only; tapsi_only = Platform B only; both = Both |
 | `experience_band_code / experience_band_label` | Experience band | ordinal | 3.0 = Under 6 months; 9.0 = 6–12 months; 18.0 = 1–2 years; 30.0 = 2–3 years; 48.0 = Over 3 years |
-| `work_type_code / work_type_label` | Work type (primary/supplementary) | categorical | fulltime = شغل اصلی و تمام وقت است(بیش از ۴۰ ساعت  در هفته); fulltime = Primary, not full-time (20–40h/week); parttime = Secondary/part-time (<20h/week) |
+| `work_type_code / work_type_label` | Work type (primary/supplementary) | categorical | fulltime = Primary, full-time (>40h/week); parttime = Primary, not full-time (20–40h/week); parttime = Secondary/part-time (<20h/week) |
 | `gender_code / gender_label` | Gender | categorical | male = Male; female = Female |
 | `income_avg_monthly_code / income_avg_monthly_label` | Income avg monthly | ordinal | 6.0 = Under 8M toman; 10.0 = 8–12M toman; 14.0 = 12–16M toman; 18.0 = 16–20M toman; 22.5 = 20–25M toman; 27.5 = 25–30M toman; 32.5 = 30–35M toman; 38.0 = Over 35M toman |
 | `work_hours_daily_code / work_hours_daily_label` | Work hours daily | ordinal | 4.5 = Under 6h; 7.0 = 6–8h; 9.0 = 8–10h; 11.0 = ۱۰ تا ۱۲ ساعت; 13.0 = بیش از ۱۲ ساعت |
@@ -45,7 +45,7 @@
 | `return_perception_code / return_perception_label` | Return perception | likert | 1 = Much less than expected; 2 = Less; 3 = As expected; 4 = More; 5 = Much more than expected |
 | `risk_distribution_code / risk_distribution_label` | Risk distribution | ordinal | 1 = Entirely on me; 2 = Mostly on me; 3 = Equal between me and platform; 4 = Mostly on platform; 5 = Entirely on platform |
 | `gharar_distress_code / gharar_distress_label` | Gharar distress | likert | 1 = Not worried at all; 2 = Slightly worried; 3 = Somewhat worried; 4 = Quite worried; 5 = Very worried |
-| `predictability_code / predictability_label` | Predictability | likert | 1 = Cannot at all; 2 = With difficulty; 3 = Medium; 4 = Somewhat; 5 = Fully predictable |
+| `predictability_code / predictability_label` | Predictability | likert | 1 = Cannot at all; 2 = With difficulty; 3 = Somewhat; 4 = Fairly good; 5 = Fully predictable |
 | `ghonm_balgorm_code / ghonm_balgorm_label` | Ghonm balgorm | likert | 1 = Completely unfair; 2 = Somewhat unfair; 3 = Neither; 4 = Somewhat; 4 = Somewhat fair; 4 = Somewhat fair; 5 = Completely fair; None = No opinion; 5 = Completely fair |
 | `fair_share_code / fair_share_label` | Fair share | likert | 1 = Completely unfair; 2 = Somewhat unfair; 3 = Neither; 4 = Somewhat; 4 = Somewhat fair; 4 = Somewhat fair; 5 = Completely fair; None = No opinion; 5 = Completely fair |
 | `overall_justice_code / overall_justice_label` | Overall fairness of relationship | likert | 1 = Completely unfair; 2 = Somewhat unfair; 3 = Neither; 4 = Somewhat; 4 = Somewhat fair; 4 = Somewhat fair; 5 = Completely fair; None = No opinion; 5 = Completely fair |

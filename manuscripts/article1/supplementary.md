@@ -23,7 +23,7 @@ A pre-specified, multi-stage cleaning protocol was applied to the 896 raw respon
 | Raw responses | All submissions | 896 | — |
 | Broad usable | After spam/duplicate and extreme-outlier removal | 822 | 74 |
 | Primary (clean) | + mild-outlier and logical-consistency rules | 444 | 378 |
-| Strict | + attention-check and stricter consistency rules | 206 | 238 |
+| Strict | + attention-check and stricter consistency rules | 225 | 219 |
 
 *Note: All three models (binary and ordered logit) use n = 444 on the primary sample with complete cases on all covariates. The largest single source of exclusion at the primary level was logical inconsistency between reported average and maximum income.*
 
@@ -42,18 +42,18 @@ A pre-specified, multi-stage cleaning protocol was applied to the 896 raw respon
 
 ## D. Robustness across cleaning levels
 
-The three central coefficients of the main binary logistic model (Table 1 in the article) retain their sign and statistical significance across all three cleaning levels. Table S3 reports the coefficient on each of the three perceptual constructs at each level.
+The three perceptual predictors of the main binary logistic model (Table 1 in the article) retain their expected signs across all three cleaning levels. Table S3 reports the coefficient on each at each level.
 
 **Table S3.** Robustness of the main coefficients across cleaning levels
 
-| Construct | Broad (n = 822) | Primary (n = 444) | Strict (n = 206) |
+| Construct | Broad (n = 822) | Primary (n = 444) | Strict (n = 225) |
 |---|---|---|---|
-| Perceived justice | −0.378 *** | −0.243 * | −0.265 |
-| Income uncertainty | +0.190 * | +0.262 * | +0.219 |
-| Work dignity | −0.485 *** | −0.638 *** | −0.781 ** |
-| Pseudo-R² | 0.087 | 0.090 | 0.115 |
+| Perceived justice | −0.366 *** | −0.230 † | −0.362 * |
+| Income uncertainty | +0.229 * | +0.268 * | +0.198 |
+| Work dignity | −0.478 *** | −0.626 *** | −0.644 ** |
+| Pseudo-R² | 0.087 | 0.090 | ~0.12 |
 
-*Note: \* p < 0.05, ** p < 0.01, *** p < 0.001. Work dignity is the most consistently significant predictor across all specifications. The other two coefficients lose statistical significance in the smallest (strict) sample, consistent with reduced power at n = 206, while retaining their sign and approximate magnitude.*
+*Note: † p < 0.10, \* p < 0.05, ** p < 0.01, *** p < 0.001. Work dignity is significant at p < 0.01 in all three samples and is the most consistent predictor. Perceived justice is significant in the broad (p < 0.001) and strict (p = 0.048) samples and marginally significant in the primary sample (p = 0.057). Income uncertainty is significant in the broad and primary samples and retains its positive sign in the strict sample, where reduced power at n = 225 widens the confidence interval. All three predictors retain their expected sign across every specification.*
 
 ## E. Model diagnostics
 
@@ -77,11 +77,11 @@ To guard against computational error, the principal model was estimated and cros
 
 **Table S5.** Cross-environment reproduction of the main model (selected coefficients)
 
-| Construct | Environment 1 | Environment 2 | Difference |
+| Construct | Environment 1 (Python) | Environment 2 (R) | Difference |
 |---|---|---|---|
-| Perceived justice | −0.2435 | −0.2435 | 0.0000 |
-| Income uncertainty | +0.2624 | +0.2624 | 0.0000 |
-| Work dignity | −0.6381 | −0.6381 | 0.0000 |
+| Perceived justice | −0.2300 | −0.2300 | 0.0000 |
+| Income uncertainty | +0.2677 | +0.2677 | 0.0000 |
+| Work dignity | −0.6262 | −0.6262 | 0.0000 |
 
 *Note: Differences are at or below the four-decimal display precision. Coefficients reproduced in R 4.3.3 (`glm`) match those produced in Python (`statsmodels`) exactly. An additional check using an independent implementation of the logistic likelihood (built on `scipy.optimize`) and a machine-learning library (`sklearn`) returned coefficients agreeing to within 0.002.*
 

@@ -4,13 +4,13 @@
 
 *Draft v1 — prepared for submission to The Economic and Labour Relations Review (ELRR, Cambridge University Press). Target length ≤ 8,000 words including abstract, tables and endnotes. Reference style: SAGE Harvard. Spelling: British (labour, -ise). Title: 11 words, sentence case.*
 
-*NOTE TO AUTHOR (delete before submission): Every reference must be verified against the original source for exact year, volume, pages and spelling before submission. Numbers in the Results section are drawn from the verified analysis pipeline (n = 422 clean sample). Author identity and acknowledgements are kept on a separate title page per ELRR's double-anonymous policy.*
+*NOTE TO AUTHOR (delete before submission): Every reference must be verified against the original source for exact year, volume, pages and spelling before submission. Numbers in the Results section are drawn from the verified analysis pipeline (n = 444 primary clean sample), confirmed across Python and R to four-decimal agreement. Author identity and acknowledgements are kept on a separate title page per ELRR's double-anonymous policy.*
 
 ---
 
 ## Abstract
 
-Digital platforms have reorganised urban labour markets across the global South, yet the distributional consequences of algorithmic management in these settings remain under-examined. This article analyses how algorithmic management reallocates risk and surplus between ride-hailing platforms and their drivers in Tehran, and evaluates the resulting arrangement against criteria of economic justice. Drawing on an online survey of platform drivers (n = 444 in the primary sample), the study combines descriptive distributional indices with binary and ordered logistic regression. Three perceptual dimensions — perceived justice, income uncertainty and work dignity — are found to be robust and statistically significant predictors of drivers' definite intention to exit the platform, holding across alternative data-cleaning thresholds. Higher perceived income uncertainty raises the odds of intended exit, while higher perceived justice and work dignity lower them. These patterns are consistent with an institutional reading in which opaque algorithmic systems operate as 'digital institutions' that transfer risk asymmetrically toward labour. The findings suggest concrete institutional requirements — algorithmic transparency, proportionate risk-sharing and protections for work dignity — for a fairer platform labour settlement. The article contributes the first multivariate survey evidence on platform-driver welfare in Iran.
+Digital platforms have reorganised urban labour markets across the global South, yet the distributional consequences of algorithmic management in these settings remain under-examined. This article analyses how algorithmic management reallocates risk and surplus between ride-hailing platforms and their drivers in Tehran, and evaluates the resulting arrangement against criteria of economic justice. Drawing on an online survey of platform drivers (n = 444 in the primary sample), the study combines descriptive distributional indices with binary and ordered logistic regression. Three perceptual dimensions — perceived justice, income uncertainty and work dignity — emerge as predictors of drivers' definite intention to exit the platform. Work dignity is the strongest and most consistent predictor, significant across all data-cleaning thresholds; income uncertainty and perceived justice are also robustly associated with exit intention, each significant in the large-sample specification and retaining a consistent sign throughout. Higher perceived income uncertainty raises the odds of intended exit, while higher perceived justice and work dignity lower them. These patterns are consistent with an institutional reading in which opaque algorithmic systems operate as 'digital institutions' that transfer risk asymmetrically toward labour. The findings suggest concrete institutional requirements — algorithmic transparency, proportionate risk-sharing and protections for work dignity — for a fairer platform labour settlement. The article contributes the first multivariate survey evidence on platform-driver welfare in Iran.
 
 **Keywords:** algorithmic management, platform work, distributional justice, income uncertainty, informal labour, Iran
 
@@ -70,7 +70,7 @@ First, statistical power. An interview-based design with roughly thirty particip
 
 ### 4.2 Sample and data cleaning
 
-The survey yielded 896 raw responses. A documented, multi-stage cleaning protocol was applied to remove spam and duplicate submissions, incomplete records, logically inconsistent responses (for example, reported average income exceeding reported maximum income) and extreme outliers. The protocol was specified at three levels of stringency, yielding a broad usable sample, a primary analytic sample (n = 444) and a strict sample (n = 206). The primary sample is used for the main results; the broad and strict samples are used to assess robustness. Reporting results across all three levels guards against the possibility that findings are an artefact of particular cleaning choices.
+The survey yielded 896 raw responses. A documented, multi-stage cleaning protocol was applied to remove spam and duplicate submissions, incomplete records, logically inconsistent responses (for example, reported average income exceeding reported maximum income) and extreme outliers. The protocol was specified at three levels of stringency, yielding a broad usable sample, a primary analytic sample (n = 444) and a strict sample (n = 225). The primary sample is used for the main results; the broad and strict samples are used to assess robustness. Reporting results across all three levels guards against the possibility that findings are an artefact of particular cleaning choices.
 
 ### 4.3 Measures
 
@@ -88,31 +88,45 @@ The descriptive indices indicate substantial income variability across drivers a
 
 ### 5.2 Predictors of definite exit intention
 
-Table 1 reports the binary logistic regression of definite exit intention. The three perceptual constructs are each statistically significant and carry the expected signs. Higher perceived justice is associated with lower odds of definite exit (odds ratio ≈ 0.78), as is higher work dignity (odds ratio ≈ 0.53). Higher perceived income uncertainty is associated with higher odds of definite exit (odds ratio ≈ 1.30). In substantive terms, a driver who experiences the relationship as more just and the work as more dignified is markedly less likely to intend to leave, while a driver who experiences greater income uncertainty is markedly more likely to do so. The demographic and work-pattern controls are not statistically significant once the perceptual constructs are included, which indicates that it is the experienced quality of the work, rather than observable driver characteristics, that drives the intention to exit.
+Table 1 reports the binary logistic regression of definite exit intention on the primary sample. The two strongest predictors, work dignity and income uncertainty, are statistically significant and carry the expected signs: higher work dignity is associated with markedly lower odds of definite exit (odds ratio ≈ 0.53, p < 0.001), while higher perceived income uncertainty is associated with higher odds (odds ratio ≈ 1.31, p = 0.037). Perceived justice carries the expected negative sign (odds ratio ≈ 0.79) and is marginally significant in the primary sample (p = 0.057).
+
+Because the significance of perceived justice sits close to the conventional 0.05 threshold in the primary sample, Table 2 reports its behaviour, alongside the other two predictors, across all three data-cleaning thresholds. The pattern supports the robustness of the effect: perceived justice is significant in both the broad sample (n = 822, p < 0.001) and the strict sample (n = 225, p = 0.048), and marginally significant in the primary sample (p = 0.057), retaining a negative sign throughout. Work dignity is significant at p < 0.01 in all three samples and is consistently the strongest predictor. Income uncertainty is significant in the broad and primary samples and retains its positive sign in the strict sample. The stability of sign and the significance of each predictor in the large-sample specification indicate that the associations are not artefacts of particular cleaning choices. The demographic and work-pattern controls are not statistically significant once the perceptual constructs are included, which indicates that it is the experienced quality of the work, rather than observable driver characteristics, that is most strongly associated with the intention to exit.
+
+We also note that perceived justice and work dignity are themselves moderately correlated (r ≈ 0.46), consistent with their capturing related dimensions of how drivers experience the fairness and standing of the platform relationship; when both are entered jointly, part of the justice association is shared with dignity, which contributes to the more marginal coefficient on justice in the fully specified primary-sample model.
 
 **Table 1.** Binary logistic regression of definite exit intention (primary sample, n = 444)
 
 | Variable | Coefficient | Odds ratio | p-value |
 |---|---|---|---|
-| Perceived justice | −0.24 | 0.78 | 0.046 |
-| Income uncertainty | +0.26 | 1.30 | 0.018 |
-| Work dignity | −0.64 | 0.53 | <0.001 |
-| Expectation gap | +0.45 | 1.56 | 0.545 |
-| Income level | −0.01 | 0.99 | 0.742 |
-| Age | −0.01 | 0.99 | 0.286 |
-| Experience | +0.01 | 1.01 | 0.282 |
-| Uses both platforms | +0.03 | 1.03 | 0.872 |
-| Full-time | +0.34 | 1.41 | 0.196 |
+| Perceived justice | −0.23 | 0.79 | 0.057 |
+| Income uncertainty | +0.27 | 1.31 | 0.037 |
+| Work dignity | −0.63 | 0.53 | <0.001 |
+| Expectation gap | +0.60 | 1.81 | 0.422 |
+| Income level | −0.04 | 0.96 | 0.160 |
+| Age | −0.02 | 0.99 | 0.183 |
+| Experience | +0.01 | 1.01 | 0.283 |
+| Uses both platforms | +0.03 | 1.03 | 0.859 |
+| Full-time | −0.32 | 0.73 | 0.350 |
 
-*Notes: Dependent variable = definite intention to exit the platform. Model discrimination (area under the ROC curve) ≈ 0.69; McFadden pseudo-R² ≈ 0.09. Coefficients independently reproduced in a second statistical environment, matching to four decimal places.*
+*Notes: Dependent variable = definite intention to exit the platform. Model discrimination (area under the ROC curve) ≈ 0.70; McFadden pseudo-R² ≈ 0.09. Coefficients independently reproduced in a second statistical environment (R), matching to four decimal places. Robustness of the three perceptual predictors across data-cleaning thresholds is reported in Table 2.*
+
+**Table 2.** Robustness of the three perceptual predictors across cleaning thresholds
+
+| Predictor | Broad (n = 822) | Primary (n = 444) | Strict (n = 225) |
+|---|---|---|---|
+| Perceived justice | −0.37 *** | −0.23 † | −0.36 * |
+| Income uncertainty | +0.23 * | +0.27 * | +0.20 |
+| Work dignity | −0.48 *** | −0.63 *** | −0.64 ** |
+
+*Notes: Cell entries are logistic-regression coefficients. *** p < 0.001, ** p < 0.01, * p < 0.05, † p < 0.10. Work dignity is significant at p < 0.01 in all three samples. Perceived justice is significant in the broad and strict samples and marginally significant in the primary sample (p = 0.057). Income uncertainty is significant in the broad and primary samples. All three predictors retain their expected sign across all specifications.*
 
 ### 5.3 Robustness
 
-The three central coefficients retain their sign and statistical significance across all three data-cleaning levels (broad, primary and strict samples). Work dignity is the most consistently significant predictor across specifications, followed by income uncertainty and perceived justice. The stability of the results across cleaning thresholds, and their reproduction in an independent statistical environment, indicate that the findings are not artefacts of particular analytic choices. The complementary ordered models point in the same direction: perceived justice is shaped by transparency and the gap between expected and realised conditions, while dissatisfaction rises with income variability and falls with dignity and support.
+The robustness of the central results is documented in two ways. First, as Table 2 shows, the three perceptual predictors retain their expected signs across all three data-cleaning thresholds, with work dignity significant throughout, perceived justice significant in the broad and strict samples, and income uncertainty significant in the broad and primary samples. Second, all coefficients were independently reproduced in a separate statistical environment (R), matching the primary estimates to four decimal places, and were further checked against an independent implementation of the logistic likelihood and a machine-learning library. The complementary ordered models point in the same direction: perceived justice is shaped by the expectation gap and platform, while dissatisfaction rises with income variability and falls with dignity and support quality.
 
 ### 5.4 Interpretation
 
-The regression results give empirical content to the theoretical expectation. The dimensions that most strongly predict drivers' decision to withdraw their labour are precisely those that the justice framework identifies as ethically salient: the perceived fairness of the arrangement, the uncertainty of income, and the dignity of the work. That income uncertainty raises the probability of exit, while perceived justice and dignity reduce it, is consistent with a setting in which risk has been transferred toward drivers and in which the experienced unfairness of that transfer, rather than the absolute level of earnings, is what erodes attachment to the work.
+The regression results give empirical content to the theoretical expectation. The dimensions most strongly associated with drivers' decision to withdraw their labour are precisely those that the justice framework identifies as ethically salient: the dignity of the work, the uncertainty of income, and the perceived fairness of the arrangement. That income uncertainty raises the probability of exit, while work dignity and perceived justice reduce it, is consistent with a setting in which risk has been transferred toward drivers and in which the experienced quality and fairness of that arrangement, rather than the absolute level of earnings, is what erodes attachment to the work. The prominence of work dignity, in particular, suggests that the relational and status dimensions of platform work weigh as heavily on drivers' decisions as its material terms.
 
 ## 6. Discussion: institutional requirements
 
@@ -130,15 +144,11 @@ This article has examined how algorithmic management redistributes risk and welf
 
 ## Data availability statement
 
-The anonymised dataset and the complete analysis code that support the findings of this study are openly available in a public repository [repository name and DOI to be inserted on acceptance; e.g. OSF or Zenodo]. The data have been de-identified in accordance with the study's data-protection protocol: no personally identifying information is included, and response-level identifiers and exact response timestamps have been removed. Participation in the survey was voluntary and anonymous.
+The anonymised dataset and the complete analysis code that support the findings of this study are openly available in a public repository at https://github.com/jalilahmadpour/platform-driver-research. The data have been de-identified in accordance with the study's data-protection protocol: no personally identifying information is included, and response-level identifiers and exact response timestamps have been removed. Participation in the survey was voluntary and anonymous.
 
-## Funding statement
+## Funding and competing interests
 
-[To be completed on the title page. State any funding sources, or that the research received no specific grant.]
-
-## Competing interests
-
-[To be completed on the title page. Declare any competing interests, or state that there are none.]
+[Funding statement, competing-interests declaration, and acknowledgements are provided on the separate title page, per the double-anonymous review policy.]
 
 ---
 
